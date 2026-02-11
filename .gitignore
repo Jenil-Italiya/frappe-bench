@@ -1,0 +1,45 @@
+# ---- Bench / Frappe ----
+env/
+*.pyc
+__pycache__/
+*.log
+logs/
+pids/
+*.pid
+*.sock
+*.sqlite
+*.db
+
+# ---- Node / Frontend ----
+node_modules/
+yarn-error.log
+npm-debug.log*
+dist/
+build/
+
+# ---- Sites ----
+sites/*/private/
+sites/*/public/files/
+sites/*/public/attachments/
+sites/*/locks/
+sites/*/logs/
+sites/*/node_modules/
+sites/*/assets/
+sites/*/backup/
+sites/*/backups/
+sites/*/cache/
+sites/*/private/backups/
+
+# Keep site configs (important)
+!sites/common_site_config.json
+!sites/apps.txt
+!sites/site_config.json
+!sites/currentsite.txt
+
+# ---- Bench config ----
+config/
+*.bak
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
